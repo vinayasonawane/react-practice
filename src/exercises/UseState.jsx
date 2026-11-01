@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const CountDemo = () => {
+const UseStateDemo = () => {
   const [count, setCount] = useState(0);
 
   return (
@@ -46,4 +46,4 @@ const CountDemo = () => {
   );
 };
 
-export default CountDemo;
+export default UseStateDemo;

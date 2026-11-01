@@ -1,6 +1,7 @@
 import ApiCall from "./exercises/ApiCallDemo";
 import "./App.css";
-import CountDemo from "./exercises/CountDemo";
+import UseStateDemo from "./exercises/UseState";
+import ReduxToolkit from "./exercises/ReduxToolkit";
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
@@ -11,15 +12,16 @@ import UserDetails from "./exercises/UserDetails";
 function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-gray-100">
+      <div>
         <Header />
         <div className="flex">
           <Sidebar />
-          <main className="p-8">
+          <main className="min-w-0 flex-1 p-8">
             <Routes>
               <Route path="/" element={<Home />} />
+              <Route path="/useState" element={<UseStateDemo />} />
+              <Route path="/rtk" element={<ReduxToolkit />} />
               <Route path="/api" element={<ApiCall />} />
-              <Route path="/count" element={<CountDemo />} />
               <Route path="/react-exercises" element={<Exercises />} />
               <Route
                 path="/react-exercises/fetch-users"

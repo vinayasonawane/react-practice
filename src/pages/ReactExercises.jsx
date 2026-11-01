@@ -29,21 +29,19 @@ const ReactExercises = () => {
   return (
     <div className="container mx-auto p-6">
       <h1 className="mb-6 text-2xl font-bold">React Practice Exercises</h1>
-
       <div className="grid grid-cols-2 gap-6">
         {exercises.map((exercise) => (
           <Link to="/react-exercises/fetch-users">
             <div
               key={exercise.id}
-              className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm"
+              className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm dark:border-gray-700 dark:bg-gray-900"
             >
               <h2 className="mb-3 text-lg font-semibold">{exercise.title}</h2>
-
-              <p className="mb-3 text-gray-700">
+              <p className="mb-3 text-gray-700 dark:text-gray-300">
                 <strong>Problem:</strong> {exercise.problem}
               </p>
 
-              <p className="text-sm leading-6 text-gray-600">
+              <p className="text-sm leading-6 text-gray-600 dark:text-gray-400">
                 <strong>Description:</strong> {exercise.description}
               </p>
             </div>
