@@ -20,7 +20,7 @@ function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/useState" element={<UseStateDemo />} />
-              <Route path="/rtk" element={<ReduxToolkit />} />
+              <Route path="/redux" element={<ReduxToolkit />} />
               <Route path="/api" element={<ApiCall />} />
               <Route path="/react-exercises" element={<Exercises />} />
               <Route

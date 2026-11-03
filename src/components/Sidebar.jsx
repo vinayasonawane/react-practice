@@ -5,6 +5,7 @@ const Sidebar = () => {
     { name: "Home", path: "/" },
     { name: "UseState Hook", path: "/count" },
     { name: "API Call", path: "/api" },
+    { name: "Redux Toolkit", path: "/redux" },
     { name: "React Exercises", path: "/react-exercises" },
   ];
 
