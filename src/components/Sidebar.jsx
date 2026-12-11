@@ -1,17 +1,13 @@
-import { NavLink, useLocation } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 const Sidebar = () => {
   const menuItems = [
     { name: "Home", path: "/" },
-    { name: "UseState Hook", path: "/count" },
+    { name: "UseState Hook", path: "/useState" },
     { name: "API Call", path: "/api" },
     { name: "Redux Toolkit", path: "/redux" },
-    { name: "React Exercises", path: "/react-exercises" },
+    { name: "Custom Hook", path: "/custom-hook" },
   ];
-
-  const location = useLocation();
-
-  const isExerciseActive = location.pathname.startsWith("/react-exercises/");
 
   return (
     <aside className="w-64 shrink-0 bg-gray-900 p-5 text-white h-[calc(100vh-64px)]">
@@ -25,7 +21,7 @@ const Sidebar = () => {
             end={item.path === "/"}
             className={({ isActive }) =>
               `rounded-lg px-4 py-3 ${
-                isActive || item.path === isExerciseActive
+                isActive
                   ? "bg-emerald-600 text-white"
                   : "text-gray-300 hover:bg-gray-800 hover:text-white"
               }`

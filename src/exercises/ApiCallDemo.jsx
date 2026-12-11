@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import Welcome from "../components/Welcome";
 
 const ApiCall = () => {
   const [users, setUsers] = useState([]);
@@ -13,7 +14,7 @@ const ApiCall = () => {
 
   return (
     <div>
-      <h1 className="mb-6 text-2xl font-bold">API call</h1>
+      <Welcome welcomeNote="API Call Demo" />
       <p className="mb-2">
         In React, an API call allows us to fetch data from a server or send data
         to it. The Fetch API is used to make HTTP requests such as GET, POST,
