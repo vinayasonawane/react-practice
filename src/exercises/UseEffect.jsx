@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import Welcome from "../components/Welcome";
 
-const ApiCall = () => {
+const UseEffect = () => {
   const [users, setUsers] = useState([]);
 
   useEffect(() => {
@@ -47,7 +47,7 @@ const ApiCall = () => {
   );
 };
 
-export default ApiCall;
+export default UseEffect;
 
 /*
 # api call

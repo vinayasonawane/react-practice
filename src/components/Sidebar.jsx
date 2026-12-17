@@ -4,7 +4,7 @@ const Sidebar = () => {
   const menuItems = [
     { name: "Home", path: "/" },
     { name: "UseState Hook", path: "/useState" },
-    { name: "API Call / UseEffect", path: "/api" },
+    { name: "API Call / UseEffect", path: "/useEffect" },
     { name: "Redux Toolkit", path: "/redux" },
     { name: "Custom Hook", path: "/custom-hook" },
     { name: "Default Props", path: "/default-props" },
@@ -13,6 +13,7 @@ const Sidebar = () => {
     { name: "UseCallback Hook", path: "/usecallback" },
     { name: "UseMemo Hook", path: "/usememo" },
     { name: "UseRef Hook", path: "/useref" },
+    { name: "UseLayoutEffect", path: "/uselayouteffect" },
   ];
 
   return (

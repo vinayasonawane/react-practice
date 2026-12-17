@@ -1,4 +1,3 @@
-import ApiCall from "./exercises/ApiCallDemo";
 import "./App.css";
 import UseStateDemo from "./exercises/UseStateDemo";
 import ReduxToolkit from "./exercises/ReduxToolkit";
@@ -14,6 +13,8 @@ import UseReducer from "./exercises/UseReducer";
 import UseCallback from "./exercises/UseCallback";
 import UseMemo from "./exercises/UseMemo";
 import UseRefDemo from "./exercises/UseRefDemo";
+import UseEffect from "./exercises/UseEffect";
+import UseLayoutEffect from "./exercises/UseLayoutEffect";
 
 function App() {
   return (
@@ -28,7 +29,7 @@ function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/useState" element={<UseStateDemo />} />
                 <Route path="/redux" element={<ReduxToolkit />} />
-                <Route path="/api" element={<ApiCall />} />
+                <Route path="/useeffect" element={<UseEffect />} />
                 <Route path="/custom-hook" element={<CustomHook />} />
                 <Route path="/default-props" element={<DefaultProps />} />
                 <Route path="/immutable-state" element={<ImmutableState />} />
@@ -36,6 +37,7 @@ function App() {
                 <Route path="/usecallback" element={<UseCallback />} />
                 <Route path="/usememo" element={<UseMemo />} />
                 <Route path="/useref" element={<UseRefDemo />} />
+                <Route path="/uselayouteffect" element={<UseLayoutEffect />} />
               </Routes>
             </main>
           </div>
