@@ -13,7 +13,7 @@ const ApiCall = () => {
   }, []);
 
   return (
-    <div>
+    <div className="container mx-auto p-6">
       <Welcome welcomeNote="API Call Demo" />
       <p className="mb-2">
         In React, an API call allows us to fetch data from a server or send data

@@ -5,8 +5,13 @@ const UseStateDemo = () => {
 
   return (
     <div className="container mx-auto p-6">
+      {console.log("UseStateDemo rendered")}
       <h1 className="mb-6 text-2xl font-bold">UseState hook</h1>
-      <p className="mb-2">In React, state is a component's built-in memory.</p>
+      <p className="mb-2">
+        In React, state is a component's built-in memory. State is an object
+        used to store data inside the component. When state changes, React
+        automatically re-renders the component and updates the UI.
+      </p>
       <pre>
         const [state, setState] = useState(initialValue);
         <br />

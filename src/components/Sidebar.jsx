@@ -4,13 +4,19 @@ const Sidebar = () => {
   const menuItems = [
     { name: "Home", path: "/" },
     { name: "UseState Hook", path: "/useState" },
-    { name: "API Call", path: "/api" },
+    { name: "API Call / UseEffect", path: "/api" },
     { name: "Redux Toolkit", path: "/redux" },
     { name: "Custom Hook", path: "/custom-hook" },
+    { name: "Default Props", path: "/default-props" },
+    { name: "Immutable State", path: "/immutable-state" },
+    { name: "UseReducer Hook", path: "/usereducer" },
+    { name: "UseCallback Hook", path: "/usecallback" },
+    { name: "UseMemo Hook", path: "/usememo" },
+    { name: "UseRef Hook", path: "/useref" },
   ];
 
   return (
-    <aside className="w-64 shrink-0 bg-gray-900 p-5 text-white h-[calc(100vh-64px)]">
+    <aside className="h-[calc(100vh-64px)] w-64 shrink-0 overflow-y-auto custom-scrollbar bg-gray-900 p-5 text-white">
       <h2 className="mb-6 text-lg font-bold">Demo List</h2>
 
       <nav aria-label="Demo navigation" className="flex flex-col gap-2">
