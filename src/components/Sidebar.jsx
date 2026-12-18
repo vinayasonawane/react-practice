@@ -15,10 +15,11 @@ const Sidebar = () => {
     { name: "UseRef Hook", path: "/useref" },
     { name: "UseLayoutEffect", path: "/uselayouteffect" },
     { name: "EventHandlers", path: "/eventhandlers" },
+    { name: "Conditional Rendering", path: "/conditionalrendering" },
   ];
 
   return (
-    <aside className="h-[calc(100vh-64px)] w-64 shrink-0 overflow-y-auto custom-scrollbar bg-gray-900 p-5 text-white">
+    <aside className="fixed left-0 top-16 z-10 h-[calc(100vh-64px)] w-64 shrink-0 overflow-y-auto custom-scrollbar bg-gray-900 p-5 text-white">
       <h2 className="mb-6 text-lg font-bold">Demo List</h2>
 
       <nav aria-label="Demo navigation" className="flex flex-col gap-2">

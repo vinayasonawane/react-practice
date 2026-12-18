@@ -16,16 +16,17 @@ import UseRefDemo from "./exercises/UseRefDemo";
 import UseEffect from "./exercises/UseEffect";
 import UseLayoutEffect from "./exercises/UseLayoutEffect";
 import EventHandlers from "./exercises/EventHandlers";
+import ConditionalRendering from "./exercises/ConditionalRendering";
 
 function App() {
   return (
     <BrowserRouter>
       <UseContextDemo>
-        <div>
+        <div className="h-screen overflow-hidden">
           <Header />
-          <div className="flex">
+          <div className="flex h-full pt-16">
             <Sidebar />
-            <main className="min-w-0 flex-1 p-8">
+            <main className="ml-64 min-h-0 min-w-0 flex-1 overflow-y-auto p-8">
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/useState" element={<UseStateDemo />} />
@@ -40,6 +41,10 @@ function App() {
                 <Route path="/useref" element={<UseRefDemo />} />
                 <Route path="/uselayouteffect" element={<UseLayoutEffect />} />
                 <Route path="/eventhandlers" element={<EventHandlers />} />
+                <Route
+                  path="/conditionalrendering"
+                  element={<ConditionalRendering />}
+                />
               </Routes>
             </main>
           </div>
