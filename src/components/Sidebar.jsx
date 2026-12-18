@@ -14,6 +14,7 @@ const Sidebar = () => {
     { name: "UseMemo Hook", path: "/usememo" },
     { name: "UseRef Hook", path: "/useref" },
     { name: "UseLayoutEffect", path: "/uselayouteffect" },
+    { name: "EventHandlers", path: "/eventhandlers" },
   ];
 
   return (
