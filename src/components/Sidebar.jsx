@@ -16,6 +16,8 @@ const Sidebar = () => {
     { name: "UseLayoutEffect", path: "/uselayouteffect" },
     { name: "EventHandlers", path: "/eventhandlers" },
     { name: "Conditional Rendering", path: "/conditionalrendering" },
+    { name: "List & keys", path: "/listdemo" },
+    { name: "HOC", path: "/hoc" },
   ];
 
   return (

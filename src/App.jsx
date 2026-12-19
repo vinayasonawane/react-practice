@@ -17,6 +17,8 @@ import UseEffect from "./exercises/UseEffect";
 import UseLayoutEffect from "./exercises/UseLayoutEffect";
 import EventHandlers from "./exercises/EventHandlers";
 import ConditionalRendering from "./exercises/ConditionalRendering";
+import ListAndKeys from "./exercises/ListAndKeys";
+import HOC from "./exercises/HOC";
 
 function App() {
   return (
@@ -41,6 +43,8 @@ function App() {
                 <Route path="/useref" element={<UseRefDemo />} />
                 <Route path="/uselayouteffect" element={<UseLayoutEffect />} />
                 <Route path="/eventhandlers" element={<EventHandlers />} />
+                <Route path="/listdemo" element={<ListAndKeys />} />
+                <Route path="/hoc" element={<HOC />} />
                 <Route
                   path="/conditionalrendering"
                   element={<ConditionalRendering />}

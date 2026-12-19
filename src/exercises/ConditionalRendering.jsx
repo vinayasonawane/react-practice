@@ -47,7 +47,7 @@ const ConditionalRendering = () => {
           if a condition is true.{" "}
           <b>
             Use && when you want to display something only if the condition is
-            true.
+            true
           </b>
         </p>
         <u>{login && "Welcome using && operator"}</u>
