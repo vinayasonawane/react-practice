@@ -18,6 +18,8 @@ const Sidebar = () => {
     { name: "Conditional Rendering", path: "/conditionalrendering" },
     { name: "List & keys", path: "/listdemo" },
     { name: "HOC", path: "/hoc" },
+    { name: "Routing", path: "/routing" },
+    { name: "Form Demo", path: "/formdemo" },
   ];
 
   return (
