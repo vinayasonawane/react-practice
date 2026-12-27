@@ -22,6 +22,7 @@ import HOC from "./exercises/HOC";
 import ProductDetails from "./exercises/ProductDetails";
 import Routing from "./exercises/Routing";
 import FormDemo from "./exercises/FormDemo";
+import UseEffectCleanup from "./exercises/UseEffectCleanup";
 
 function App() {
   return (
@@ -51,6 +52,10 @@ function App() {
                 <Route path="/listdemo" element={<ListAndKeys />} />
                 <Route path="/hoc" element={<HOC />} />
                 <Route path="/formdemo" element={<FormDemo />} />
+                <Route
+                  path="/useeffectcleanup"
+                  element={<UseEffectCleanup />}
+                />
                 <Route path="/routing" element={<Routing />} />
                 <Route path="/routing/:id" element={<ProductDetails />} />
                 <Route

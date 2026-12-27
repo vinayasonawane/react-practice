@@ -56,3 +56,5 @@ loading → true or false because it's a condition.
 error → null or an error message because it stores information about the error.
 
 # component's primary role is to describe UI. A custom hook's role is to share logic.
+
+==============

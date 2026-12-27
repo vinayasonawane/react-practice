@@ -20,6 +20,7 @@ const Sidebar = () => {
     { name: "HOC", path: "/hoc" },
     { name: "Routing", path: "/routing" },
     { name: "Form Demo", path: "/formdemo" },
+    { name: "UseEffect Cleanup", path: "/useeffectcleanup" },
   ];
 
   return (
