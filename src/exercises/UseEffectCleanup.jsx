@@ -34,6 +34,8 @@ const UseEffectCleanup = () => {
         1. Before the effect runs again when its dependencies change.
         <br />
         2. When the component unmounts (is removed from the UI).
+        <br />
+        <small>*** Check demo in console ***</small>
       </p>
       {/* <p>
         <b>setTimeout() and setInterval()</b> - are browser/JavaScript timing

@@ -23,6 +23,7 @@ import ProductDetails from "./exercises/ProductDetails";
 import Routing from "./exercises/Routing";
 import FormDemo from "./exercises/FormDemo";
 import UseEffectCleanup from "./exercises/UseEffectCleanup";
+import AxiosDemo from "./exercises/AxiosDemo";
 
 function App() {
   return (
@@ -57,6 +58,7 @@ function App() {
                   element={<UseEffectCleanup />}
                 />
                 <Route path="/routing" element={<Routing />} />
+                <Route path="/axios" element={<AxiosDemo />} />
                 <Route path="/routing/:id" element={<ProductDetails />} />
                 <Route
                   path="/conditionalrendering"
