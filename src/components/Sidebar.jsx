@@ -5,7 +5,6 @@ const Sidebar = () => {
   const [search, setSearch] = useState("");
 
   const menuItems = [
-    { name: "Home", path: "/" },
     { name: "UseState Hook", path: "/useState" },
     { name: "API Call / UseEffect", path: "/useEffect" },
     { name: "Redux Toolkit", path: "/redux" },
