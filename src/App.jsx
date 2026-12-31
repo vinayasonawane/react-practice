@@ -24,6 +24,7 @@ import Routing from "./pages/Routing";
 import FormDemo from "./pages/FormDemo";
 import UseEffectCleanup from "./pages/UseEffectCleanup";
 import AxiosDemo from "./pages/AxiosDemo";
+import ErrorBoundaryDemo from "./pages/ErrorBoundary";
 
 function App() {
   return (
@@ -59,6 +60,7 @@ function App() {
                 />
                 <Route path="/routing" element={<Routing />} />
                 <Route path="/axios" element={<AxiosDemo />} />
+                <Route path="/errorboundary" element={<ErrorBoundaryDemo />} />
                 <Route path="/routing/:id" element={<ProductDetails />} />
                 <Route
                   path="/conditionalrendering"
