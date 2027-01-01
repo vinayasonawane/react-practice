@@ -25,6 +25,7 @@ const Sidebar = () => {
     { name: "UseEffect Cleanup", path: "/useeffectcleanup" },
     { name: "Axios Demo", path: "/axios" },
     { name: "Error Boundary", path: "/errorboundary" },
+    { name: "Code Splitting", path: "/codesplitting" },
   ];
 
   const filteredItems = menuItems.filter((item) =>

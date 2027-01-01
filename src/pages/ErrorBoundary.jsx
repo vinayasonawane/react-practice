@@ -21,7 +21,6 @@ const ErrorBoundaryDemo = () => {
         <h2 className="text-2lg font-bold">User List</h2>
         <p>Below error </p>
         <ErrorBoundary FallbackComponent={ErrorFallback}>
-          {/* if we remove  ErrorBoundary - app get crash / dont show any UI*/}
           <UserList />
         </ErrorBoundary>
       </div>
