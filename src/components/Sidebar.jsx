@@ -26,6 +26,7 @@ const Sidebar = () => {
     { name: "Axios Demo", path: "/axios" },
     { name: "Error Boundary", path: "/errorboundary" },
     { name: "Code Splitting", path: "/codesplitting" },
+    { name: "React Memo", path: "/reactmemo" },
   ];
 
   const filteredItems = menuItems.filter((item) =>

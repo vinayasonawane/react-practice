@@ -26,6 +26,7 @@ import FormDemo from "./pages/FormDemo";
 import UseEffectCleanup from "./pages/UseEffectCleanup";
 
 import ErrorBoundaryDemo from "./pages/ErrorBoundary";
+import ReactMemo from "./pages/ReactMemo";
 // import CodeSplitting from "./pages/CodeSplitting";
 // import AxiosDemo from "./pages/AxiosDemo";
 
@@ -71,6 +72,7 @@ function App() {
                   <Route path="/routing" element={<Routing />} />
                   <Route path="/axios" element={<AxiosDemo />} />
                   <Route path="/codesplitting" element={<CodeSplitting />} />
+                  <Route path="/reactmemo" element={<ReactMemo />} />
                   <Route
                     path="/errorboundary"
                     element={<ErrorBoundaryDemo />}

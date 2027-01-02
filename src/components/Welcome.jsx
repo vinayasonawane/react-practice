@@ -1,5 +1,8 @@
+import React from "react";
+
 const Welcome = ({ welcomeNote = "React app" }) => {
   // React app - default value for welcomeNote prop
+  console.log("Calling child component...");
 
   return (
     <div>
@@ -8,4 +11,4 @@ const Welcome = ({ welcomeNote = "React app" }) => {
   );
 };
 
-export default Welcome;
+export default React.memo(Welcome);
