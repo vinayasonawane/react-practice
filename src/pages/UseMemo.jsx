@@ -13,6 +13,7 @@ const UseMemo = () => {
   }, [plus]);
   return (
     <div className="container mx-auto p-6">
+      {console.log("DOM render.....")}
       <h1 className="mb-6 text-2xl font-bold">UseMemo hook</h1>
       <p>
         useMemo is a React Hook used to optimize performance by memoizing a
